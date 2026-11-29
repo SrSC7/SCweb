@@ -447,12 +447,19 @@
     "url": "https://docs.google.com/document/d/1zORSrir_BjtXDouKVOYp5BhFTDbvePXbnZXW8qSK7V4/export?format=docx",
     "keywords": ["Beat generation", "beatníci", "jazz", "zen-buddhismus", "Jack Kerouac", "Na cestě", "Sal Paradise", "spontánní próza", "Dharmoví tuláci", "hippies", "Podzemníci", "Allen Ginsberg", "Kvílení a jiné básně", "Moloch", "Kádiš a jiné básně", "Král majálesu", "volný verš", "William Seward Burroughs", "Feťák", "Teplouš", "Nahý oběd", "Lawrence Ferlinghetti", "Světla velkoměsta", "Skryté významy věcí", "Lunapark v hlavě", "Láska ve dnech zlosti", "Mexická noc", "Ona", "William Styron", "Ulehni v temnotách", "proud vědomí", "Zapal ten dům", "Doznání Nata Turnera", "Sophiina volba", "William Saroyan", "Odvážný mladý muž na létající hrazdě a jiné povídky", "Lidská komedie", "Tracyho tygr", "Tati, tobě přeskočilo", "Minuty na hodinách", "John Updike", "Harry Angstrom", "Králíku, utíkej!", "Králík se vrací", "Králík je bohatý", "Králík v penzi", "Čarodějky z Eastwicku", "Jerome David Salinger", "Den jako stvořený pro banánové rybičky", "konzumní společnost", "Kdo chytá v žitě", "Holden Caulfield", "Franny a Zooey", "aluze", "intertextovost", "Charles Bukowski", "Láska je pes", "Všechny řitě světa i ta má", "Faktótum", "Ženy", "Hollywood", "John Irving", "Svět podle Garpa", "groteskno", "Pravidla moštárny", "Kurt Vonnegut", "Kolíbka", "postmodernismus", "Mechanické piano", "Jatka č. 5", "Snídaně šampionů", "Joseph Heller", "Neveselá záležitost", "Hlava XXII", "byrokracie", "absurdita", "Yossarian"]
   },
-   {
+  {
     "title": "Rozhněvaní mladí muži",
     "subject": "Český Jazyk",
     "grade": "4. ročník",
     "url": "https://docs.google.com/document/d/1csT0S8CZNdSz2Iu-pMa065iR-ehXw6AddNASj9bOU5I/export?format=docx",
     "keywords": ["Rozhněvaní mladí muži", "snobismus", "pokrytectví", "měšťanská společnost", "sebeironie", "Kingsley Amis", "Staří parťáci", "Šťastný Jim", "Jim Dixon", "profesor Welch", "univerzitní román", "Ten nejasný pocit", "Egyptologové", "John Osborne", "Ohlédni se v hněvu", "Komik", "John Braine", "Místo nahoře", "Život nahoře", "Plačící hra", "John Wain", "Pospíchej dolů", "Zima v horách", "Graham Greene", "mezní situace", "Tichý Američan", "Jádro věci", "Konec dobrodružství"]
+  },
+  {
+    "title": "Neorealismus a postmoderna",
+    "subject": "Český Jazyk",
+    "grade": "4. ročník",
+    "url": "https://docs.google.com/document/d/1JZtsjexvGTIaZlcsnASj6-zZ8m7D0V2uh4d9ipfZkHs/export?format=docx",
+    "keywords": []
   },
   {
     "title": "Základy chemie",
@@ -867,7 +874,14 @@
     "subject": "Dějepis",
     "grade": "4. ročník",
     "url": " https://docs.google.com/document/d/1kBvW-jfGe8AM7mPv10Qer0Bbri4pFWQaUKc2I8pTH0c/export?format=docx",
-    "keywords": ["1.sv.válka"]
+    "keywords": ["první světová válka", "Dohoda", "Trojdohoda", "Trojspolek", "Centrální mocnosti", "Drang nach Osten", "Mitteleuropa", "Alsasko-Lotrinsko", "František Ferdinand d’Este", "Žofie Chotková", "atentát v Sarajevu", "Gavrilo Princip", "Mladá Bosna", "totální válka", "státní intervencionismus", "přídělový systém", "potravinové lístky", "černý trh", "keťas", "yperit", "Vilém II.", "Schlieffenův plán", "blesková válka", "bitva na Marně", "zákopová válka", "Ypres", "Verdun", "Somma", "Gallipolská operace", "soluňská fronta", "Lawrence z Arábie", "arménská genocida", "bitva u Tannenbergu", "Hindenburg", "průlom u Gorlice", "řeka Soča", "řeka Piava", "Woodrow Wilson", "Karel I.", "separátní mír", "parník Lusitania", "kapitulace v Compiegne", "ruská revoluce", "Mikuláš II.", "Romanovci", "Rasputin", "únorová revoluce", "prozatímní vláda", "menševici", "kadeti", "eseři", "sověty", "rudé gardy", "bolševici", "Vladimír Iljič Lenin", "dubnové teze", "Kerenskij", "Kornilov", "říjnová revoluce", "Zimní palác", "křižník Aurora", "Rada lidových komisařů", "Dekret o míru", "Dekret o půdě", "Deklarace práv národů Ruska na sebeurčení", "Lev Davidovič Trockij", "Brestlitevský mír", "český odboj", "Dobrý voják Švejk", "Karel Kramář", "Alois Rašín", "Václav Klofáč", "zahraniční odboj", "Tomáš Garrigue Masaryk", "Maffie", "Edvard Beneš", "Milan Rastislav Štefánik", "hlasisté", "Československá národní rada", "československé legie", "rota Nazdar", "Česká družina", "bitva u Zborova", "bitva u Bachmače", "sibiřská anabáze", "Čeljabinský incident", "transsibiřská magistrála", "domácí odboj", "Český svaz", "Národní výbor", "povstání v Boce Kotorské", "povstání v Rumburku", "Manifest českých spisovatelů", "Tříkrálová deklarace", "Pittsburská deklarace", "generální stávka", "Washingtonská deklarace", "muži 28. října", "Antonín Švehla", "Jiří Stříbrný", "František Soukup", "Vavro Šrobár", "Martinská deklarace", "Prozatímní ústava"]
+  },
+  {
+    "title": "20. a 30. léta ve světě",
+    "subject": "Dějepis",
+    "grade": "4. ročník",
+    "url": " https://docs.google.com/document/d/1i4igrCa3O_ZoTthCA4Me9JwlIpcvW_bz9nStit1EAzI/export?format=docx",
+    "keywords": []
   },
   {
     "title": "Základy fyziky",
